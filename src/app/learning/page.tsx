@@ -4,7 +4,7 @@ import { buildGraph } from '@/lib/knowledge-graph';
 import { Container, CtaBand, JsonLd, PageHeader } from '@/components/ui';
 
 const description =
-  'AI courses from Aapastech, starting with GenzPreneur for young founders. Taught by the people who build and run AI features in our own products.';
+  'AI courses from Aapastech, starting with GenzPreneur. Register your interest to hear when the course details and dates are published.';
 
 export const metadata = pageMetadata({ title: 'Learning: AI courses including GenzPreneur', description, path: '/learning' });
 

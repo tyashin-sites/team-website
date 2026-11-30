@@ -28,7 +28,7 @@ export default async function AboutPage() {
               Our customers are in India, Europe and North America, and each of those places has its own rules on contracts, tax and personal data. So we work through three companies. Which one you deal with depends on where you are. For a business, that is the country of its billing address.
             </p>
             <p>
-              The three companies share engineering, hosting and support. Each processes personal data for the others under a written intra-group agreement. The products and services are the same wherever you are. What changes is the company that signs your contract, bills you and answers for your data.
+              The three companies share engineering, hosting and support. Each processes personal data for the others, and a written intra-group agreement covering this is being signed. The products and services are the same wherever you are. What changes is the company that signs your contract, bills you and answers for your data.
             </p>
             <p>
               The group is led by {OFFICER}, Co-Founder and CEO, from the Greater Toronto Area. Engineering and our 3D studio are in Delhi.

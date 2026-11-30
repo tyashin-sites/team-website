@@ -309,7 +309,7 @@ export const PRODUCTS: Product[] = [
       'A CRM for companies that sell through partners: onboarding, pricing rules, quotes, approvals, e-signature, payments and renewals in one workflow.',
     oneLine: 'Partner onboarding, quotes, approvals, signing and renewals in one workflow.',
     intro:
-      'We built this to run Thridify’s own partner channel, and it now runs as its own product with Thridify as a customer. It covers the whole path from a new partner to a renewed contract: onboarding, a pricing engine that enforces your discount rules, approvals, client proposals, signing, payment and renewals.',
+      'We built this to run Thridify’s own partner channel, and we are turning it into a product of its own, with Thridify as its first customer. It covers the whole path from a new partner to a renewed contract: onboarding, a pricing engine that enforces your discount rules, approvals, client proposals, signing, payment and renewals.',
     forWho: ['Companies that sell through resellers or partners', 'Teams quoting configurable or tiered offers', 'Businesses selling across countries with different contracting entities'],
     features: [
       { title: 'Partner portal', body: 'Role-aware access, onboarding, lead routing, enablement and a production board.' },
@@ -458,7 +458,7 @@ export const SERVICES: Service[] = [
 export const COURSES = [
   {
     name: 'GenzPreneur',
-    body: 'An AI course for young founders, taught by the people who build and run Aapastech’s products.',
+    body: 'An AI course from Aapastech. Who it is for, the format and the dates will be published here.',
   },
 ];
 
@@ -511,8 +511,8 @@ export const TRUST_ITEMS: { title: string; status: 'Done' | 'In progress'; body:
   { title: 'CERT-In 180-day logs', status: 'In progress', body: 'Google Cloud logs already kept for 180 days. Cloudflare log retention is being switched on, due by 31 December 2026.', regions: ['in', 'eu', 'row'] },
   { title: 'AI chatbot disclosure', status: 'Done', body: 'The Tyashin chatbot tells visitors they are talking to an AI, as Article 50(1) of the EU AI Act requires.', regions: ['in', 'eu', 'row'] },
   { title: 'AI image labelling', status: 'In progress', body: 'Tyashin for LinkedIn labels its AI images today. Tyashin and Thridify follow before 2 December 2026 (EU) and 31 December 2026 (India).', regions: ['in', 'eu', 'row'] },
-  { title: 'Content provenance (C2PA)', status: 'In progress', body: 'We keep the C2PA content credentials that image models attach, never strip them, and are working toward membership of the Content Authenticity Initiative.', regions: ['in', 'eu', 'row'] },
-  { title: 'DMCA designated agent', status: 'In progress', body: 'Registration of our designated agent with the US Copyright Office is under way. Copyright notices already reach us at the address on our copyright page.', regions: ['row'] },
+  { title: 'Content provenance (C2PA)', status: 'In progress', body: 'Our image tools are being changed to keep the C2PA content credentials that image models attach, instead of stripping them.', regions: ['in', 'eu', 'row'] },
+  { title: 'DMCA designated agent', status: 'In progress', body: 'We have not yet registered a designated agent with the US Copyright Office. Copyright notices already reach us at the address on our copyright page, and we act on them.', regions: ['row'] },
   { title: 'GDPR controller in the EU', status: 'Done', body: 'Aapastech OÜ in Tallinn is the controller for people in the EU and the UK, with privacy notices live on every product.', regions: ['eu'] },
   { title: 'UK representative (Article 27)', status: 'In progress', body: 'Our UK GDPR representative is being appointed and will be named here.', regions: ['eu'] },
   { title: 'DPDP Act readiness', status: 'In progress', body: 'Notices, consent records and Hindi versions of our policies are being prepared ahead of the Act’s core duties.', regions: ['in'] },

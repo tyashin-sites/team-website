@@ -16,7 +16,7 @@ export default function CopyrightPage() {
       </p>
       <h2>Where to send a notice</h2>
       <p>
-        Copyright agent: {OFFICER}, <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, with &quot;Copyright notice&quot; in the subject line. Our designated agent registration with the US Copyright Office under the Digital Millennium Copyright Act is in progress. Until it appears in the Copyright Office directory, notices sent to this address are still received and acted on.
+        Copyright agent: {OFFICER}, <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, with &quot;Copyright notice&quot; in the subject line. We have not yet registered a designated agent with the US Copyright Office under the Digital Millennium Copyright Act. Notices sent to this address are received and acted on.
       </p>
       <h2>What to include</h2>
       <ul>

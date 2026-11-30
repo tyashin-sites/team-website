@@ -97,7 +97,7 @@ function EuRights() {
         Aapastech OÜ is the controller. We process enquiries to answer them (steps you asked for before a possible contract, or our legitimate interest in replying), and security logs and visit statistics on the basis of our legitimate interest in running a safe and useful site. You can object to that at any time. You can ask for access, correction, deletion, restriction or a portable copy of your data, by emailing {CONTACT_EMAIL}.
       </p>
       <p>
-        You can complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, www.aki.ee), to the authority where you live, or in the United Kingdom to the Information Commissioner&apos;s Office (ico.org.uk). Transfers outside the EU and UK are covered by standard contractual clauses. Our UK representative will be named here once appointed.
+        You can complain to the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, www.aki.ee), to the authority where you live, or in the United Kingdom to the Information Commissioner&apos;s Office (ico.org.uk). Transfers outside the EU and UK will be covered by standard contractual clauses in our intra-group agreement, which is being signed. Our UK representative will be named here once appointed.
       </p>
     </>
   );
