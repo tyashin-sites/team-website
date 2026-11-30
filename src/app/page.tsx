@@ -20,7 +20,7 @@ export const metadata = pageMetadata({
 
 const TRUST = [
   'Named Grievance Officer with published response times',
-  'Point of contact registered with CERT-In',
+  'Point of contact submitted to CERT-In',
   'GDPR controller in Tallinn for the EU and UK',
   'AI chatbots that say they are AI, AI images labelled',
 ];

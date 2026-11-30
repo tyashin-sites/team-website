@@ -18,7 +18,7 @@ export function EntityBlock() {
         })}
       </ul>
       <p>
-        The three companies share engineering, hosting and support, and each processes personal data for the others under a written intra-group agreement. Here, &quot;Aapastech&quot;, &quot;we&quot; and &quot;us&quot; mean whichever of them you deal with.
+        The three companies share engineering, hosting and support, and each processes personal data for the others. A written intra-group agreement covering this is being signed. Here, &quot;Aapastech&quot;, &quot;we&quot; and &quot;us&quot; mean whichever of them you deal with.
       </p>
     </>
   );

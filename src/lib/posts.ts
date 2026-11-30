@@ -39,7 +39,7 @@ export const POSTS: Post[] = [
   {
     slug: 'cert-in-point-of-contact',
     href: '/blog/cert-in-point-of-contact',
-    title: 'What being registered with CERT-In means for our customers',
+    title: 'What our CERT-In point of contact means for customers',
     description:
       'We gave CERT-In a point of contact on 27 October 2026. What that commits us to: incident reports within 6 hours, 180-day logs and synced clocks.',
     date: '2026-10-29',
