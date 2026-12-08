@@ -6,7 +6,7 @@ import { LegalShell } from '@/components/LegalShell';
 import { EntityBlock } from '@/components/EntityBlock';
 
 const description =
-  'How Aapastech handles personal data on aapastech.com: what we collect, why, how long we keep it, and your rights in India, the EU and UK, and Canada.';
+  'How Aapastech handles personal data on aapastech.com and our own social media accounts: what we collect, why, how long we keep it, and your rights in India, the EU and UK, and Canada.';
 
 export const metadata = pageMetadata({ title: 'Privacy notice', description, path: '/privacy' });
 
@@ -17,12 +17,12 @@ export default async function PrivacyPage() {
       title="Privacy notice"
       path="/privacy"
       description={description}
-      updated="19 November 2026"
+      updated="8 December 2026"
       current={v.chosen ? v.region : undefined}
       regionNote={`You are reading this as a visitor from ${v.entity.regionLabel === 'Everywhere else' ? 'outside India, the EU and the UK' : v.entity.regionLabel}. Your controller is ${v.entity.name}.`}
     >
       <p>
-        This notice covers aapastech.com. Each of our products (Tyashin, Thridify, YOM, WonderlyAR and Tyashin for LinkedIn) has its own privacy policy on its own site, which applies when you use that product.
+        This notice covers aapastech.com and the social media accounts we run for our own brands. Each of our products (Tyashin, Thridify, YOM, WonderlyAR and Tyashin for LinkedIn) has its own privacy policy on its own site, which applies when you use that product.
       </p>
       <h2>Who we are</h2>
       <EntityBlock />
@@ -45,6 +45,32 @@ export default async function PrivacyPage() {
       <h2 id="newsletter">Newsletter</h2>
       <p>
         If you subscribe to our newsletter, we store your email address, the date and page where you signed up, and the IP address and browser used, as a record of your consent. We then send one email with a confirmation link. You are only added to the list after you open that link, and until then we send nothing else. Every email we send has an unsubscribe link, and we stop writing as soon as you use it. The list is kept on Tyashin, our own website platform. The controller of this data is {v.entity.name}, the Aapastech company for your region shown above.
+      </p>
+      <h2 id="social-accounts">Our own social media accounts</h2>
+      <p>
+        We run social media accounts and Pages for our own brands (Aapastech, Thridify, Tyashin, YOM and BrandLabsStudio) on LinkedIn, Facebook, Instagram, YouTube and Google Business Profile. Our team plans posts and checks how they did with an internal tool, the Aapastech Content Engine, which connects to those platforms through their official APIs. Only our own staff use it, and it only connects to accounts our companies own.
+      </p>
+      <p>
+        <strong>What we receive.</strong> The platforms send us statistics about our own accounts and posts, such as views, reach, followers, clicks, reactions and shares. These are totals and do not identify you. If you comment on one of our posts or review one of our businesses, we also receive your comment or review, the name and profile picture you show publicly with it, and when you posted it, so that we can read it and reply.
+      </p>
+      <p>
+        <strong>What we do with it.</strong> We use the totals to decide what to post next. We use comments and reviews only to read and answer them. We do not use them for advertising, we do not add you to a sales list or customer database because you commented, and we do not sell or share them.
+      </p>
+      <p>
+        <strong>How long we keep it.</strong>
+      </p>
+      <ul>
+        <li>Totals: up to two years (one year for LinkedIn).</li>
+        <li>LinkedIn comments and commenter names: 48 hours.</li>
+        <li>Facebook and Instagram comments and commenter names: 90 days.</li>
+        <li>Google reviews: for as long as the review is public, so that our reply makes sense in context.</li>
+      </ul>
+      <p>If you delete your comment on the platform, we delete our copy at the next sync, at most a day later.</p>
+      <p>
+        <strong>Who processes it.</strong> The tool runs on Cloudflare and Google Cloud, which store the data for us under contract. What each platform does with your data is covered by that platform&apos;s own privacy policy.
+      </p>
+      <p>
+        <strong>Your choices.</strong> To have us delete anything we hold about you from one of these platforms, follow the steps on our <Link href="/data-deletion">data deletion page</Link> or email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. The controller of this data is {v.entity.name}, the Aapastech company for your region shown above.
       </p>
       <h2>How long we keep it</h2>
       <p>

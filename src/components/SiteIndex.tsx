@@ -47,6 +47,7 @@ export function SiteIndex() {
           <h2 className={H}>Legal</h2>
           <ul className="mt-4 space-y-2">
           <li><Link href="/privacy" className={L}>Privacy</Link></li>
+          <li><Link href="/data-deletion" className={L}>Deleting your data</Link></li>
           <li><Link href="/terms" className={L}>Terms</Link></li>
           <li><Link href="/grievance" className={L}>Grievance Officer</Link></li>
           <li><Link href="/copyright" className={L}>Copyright and DMCA</Link></li>
