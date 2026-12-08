@@ -11,7 +11,7 @@ export const metadata = pageMetadata({ title: 'Grievance Officer', description, 
 export default function GrievancePage() {
   const india = ENTITIES.in;
   return (
-    <LegalShell title="Grievance Officer" path="/grievance" description={description} updated="29 October 2026">
+    <LegalShell title="Grievance Officer" path="/grievance" description={description} updated="8 December 2026">
       <p>
         Write to us if you have a complaint about any Aapastech product (Tyashin, Thridify, YOM, WonderlyAR or Tyashin for LinkedIn), about content on a page or site we host, or about how we handle your personal data. Complaints from anyone are welcome, whether or not you have an account.
       </p>

@@ -14,6 +14,7 @@ export function getSiteRoutes(): string[] {
     '/grievance',
     '/copyright',
     '/privacy',
+    '/data-deletion',
     '/terms',
   ];
 }

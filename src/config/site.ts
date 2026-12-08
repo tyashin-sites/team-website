@@ -10,7 +10,7 @@ export const CONTACT_EMAIL = 'contact@aapastech.com';
 
 export const PHONES = {
   india: { display: '+91 96677 47082', tel: '+919667747082' },
-  canada: { display: '+1 437 800 0190', tel: '+14378000190' },
+  canada: { display: '+1 437 907 1772', tel: '+14379071772' },
 } as const;
 
 export const OFFICER = 'Shikha Gupta';
@@ -36,7 +36,7 @@ export const ENTITIES: Record<RegionId, Entity> = {
     regionLabel: 'India',
     regionShort: 'India',
     name: 'Aapastech Private Limited',
-    ids: ['CIN U72900DL2022PTC395508', 'GSTIN 06AAVCA6693D1ZK'],
+    ids: ['CIN U72900DL2022PTC395508', 'GSTIN 07AAWCA7137K1Z1'],
     address: ['Registered office: 8/3, 2nd Floor, Roop Nagar, Delhi 110007, India'],
     phone: PHONES.india,
     dataRole: 'the data fiduciary for your personal data under Indian law',
