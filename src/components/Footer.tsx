@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Container, Wordmark } from '@/components/ui';
+import { BrandMark } from '@/components/BrandMark';
+import { Container } from '@/components/ui';
 import { RegionSwitcher } from '@/components/RegionSwitcher';
 import { CONTACT_EMAIL, ENTITIES, REGION_ORDER } from '@/config/site';
 import { SiteIndex } from '@/components/SiteIndex';
@@ -11,7 +12,7 @@ export function Footer() {
       <Container className="grid gap-10 py-14 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <Link href="/" aria-label="Aapastech home">
-            <Wordmark />
+            <BrandMark />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
             The group behind Tyashin, Thridify, YOM and WonderlyAR. Software, 3D and consulting for businesses in India, Europe and North America.

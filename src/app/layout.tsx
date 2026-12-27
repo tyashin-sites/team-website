@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { IBM_Plex_Mono, Poppins } from 'next/font/google';
 import './globals.css';
+import { BrandKitStyle } from '@/components/BrandKitStyle';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { siteUrl } from '@/lib/seo';
@@ -23,6 +24,9 @@ export const viewport: Viewport = { themeColor: '#ffffff' };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${heading.variable} ${body.variable} ${mono.variable}`} style={{ backgroundColor: '#ffffff' }}>
+      <head>
+        <BrandKitStyle />
+      </head>
       <body style={{ backgroundColor: '#ffffff' }} className="min-h-screen font-body">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
           Skip to content
