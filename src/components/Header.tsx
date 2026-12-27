@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Container, Wordmark } from '@/components/ui';
+import { BrandMark } from '@/components/BrandMark';
+import { Container } from '@/components/ui';
 import { MobileNav } from '@/components/MobileNav';
 import { NAV } from '@/components/nav';
 import { NavAnchor } from '@/components/NavAnchor';
@@ -9,7 +10,7 @@ export function Header() {
     <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-border bg-background/95 backdrop-blur">
       <Container className="flex h-full items-center justify-between">
         <Link href="/" aria-label="Aapastech home">
-          <Wordmark />
+          <BrandMark />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
           {NAV.map((n) => (
