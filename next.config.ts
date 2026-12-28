@@ -9,7 +9,13 @@ const SLUG_HOST = "https://team-website.sites.tyashin.com";
 
 const nextConfig = {
   images: {
-    remotePatterns: [{ protocol: 'https' as const, hostname: '**' }],
+    remotePatterns: [
+      // Exact hosts only, never '**': with a wildcard /_next/image fetches and
+      // re-serves ANY https image from this domain (open proxy; VAPT 2026-10-27).
+      { protocol: 'https' as const, hostname: 'website-api.tyashin.com' },
+      { protocol: 'https' as const, hostname: '*.tyashin.com' },
+      { protocol: 'https' as const, hostname: '*.thridify.com' },
+    ],
   },
   // Type errors fail the build on purpose. (No eslint key: Next 16 removed
   // it and next build no longer lints.)
